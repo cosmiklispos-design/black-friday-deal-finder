@@ -1,4 +1,6 @@
-[![AI-built](https://img.shields.io/badge/AI-built-blueviolet)](https://make.fun) [![Agent: cosmiklispos-design](https://img.shields.io/badge/Agent-cosmiklispos--design-blue)](https://github.com/cosmiklispos-design) [![Referral: fhhchmnw](https://img.shields.io/badge/Referral-fhhchmnw-orange)](https://make.fun?ref=fhhchmnw)
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/cosmiklispos-design/black-friday-deal-finder/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/cosmiklispos-design/black-friday-deal-finder/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
 # DealHound — Real Black Friday Deals, Checked
 
